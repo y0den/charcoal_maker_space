@@ -21,6 +21,7 @@ Central workshop knowledge base for custom fabrication: project plans, measured 
 - [Walnut MK61 / GH60](projects/mk61-walnut.md) — mount/support and acoustic refinement
 - [Clock OS hardware and Govee housings](projects/clock-os-hardware.md) — black-and-walnut enclosures
 - [DeWalt dust splitter coupler](3d-printing/projects/dewalt-dust-coupler.md) — airtight fit-test and iteration
+- [Charcoal A3 SSD Mount](3d-printing/projects/charcoal-a3-ssd-mount.md) — planning; measurements pending
 
 ## Working reference
 

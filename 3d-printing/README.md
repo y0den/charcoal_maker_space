@@ -6,6 +6,7 @@
 - [Clock OS display enclosure](projects/clock-os-enclosures.md)
 - [Govee H5075 covers](projects/govee-h5075-covers.md)
 - [DeWalt dust splitter coupler](projects/dewalt-dust-coupler.md)
+- [Charcoal A3 SSD Mount](projects/charcoal-a3-ssd-mount.md) — planning; measurements pending
 
 ## Workflow
 Design → inspect geometry/assembled fit → small fit coupon where useful → slice in Bambu Studio → print in economical test filament → physically measure → iterate → final material.
