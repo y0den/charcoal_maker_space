@@ -13,7 +13,7 @@
 
 ## Optional 1.6 mm PCB sourcing — 2026-12-10
 - **Wanted, not purchased:** NUT65-specific 1.6 mm **non-flex-cut PCB** to compare with the current 1.2 mm flex-cut PCB; preserve tested Keygeek Y2X + GMK Stealth + FR4 setup for A/B testing.
-- **Official listing (checked 2026-12-10):** https://weikav.com/product/nut65-pcb/ advertises USD $39 and a blue Add to Cart button, but user observed the sole 1.6 mm thickness option displayed gray and not clickable. This **does not confirm** stock or unavailability: the gray variant could be a selected state or an unavailable state. Actual add-to-cart/checkout remains untested.
+- **Official listing (user-tested 2026-12-11):** https://weikav.com/product/nut65-pcb/ advertises USD $39 with a blue Add to Cart button, but the only 1.6 mm thickness option is gray and cannot be selected. Pressing Add to Cart produces a browser alert: **“Please select some product options before adding this product to your cart.”** Result: **cannot purchase through the normal product-page flow**. Root cause not verified (may be unavailable variant or broken variant configuration), so do not interpret the blue button as stock confirmation.
 - **Stock uncertainty:** NUT65 owners reported spare PCB unavailable through Weikav, KEYMaze, and AliExpress as of October 2026. KeyMaze previously supplied spares; LumeKeebs advertises complete NUT65 builds optionally supplied with 1.6 mm PCB, *not confirmed standalone PCB stock*.
 - **Next:** Check whether official checkout accepts the 1.6 mm option or contact support@weikav.com for restock/direct order; do not buy an unrelated generic 65% PCB without confirmed NUT65 pogo/mounting compatibility.
 
