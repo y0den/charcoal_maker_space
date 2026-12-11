@@ -7,7 +7,8 @@ One durable maker-space record across conversations. Organize by fabrication pro
 
 ### NUT65 / 001
 - **Verified by user (2026-11-27):** Black Weikav NUT65 and Real Wood Paper walnut sheets received. Goal is to **keep the NUT65 original mechanical and acoustic system** and make the outside black aluminum + genuine walnut.
-- **User-tested 2026-12-10:** NUT65 with Keygeek Y2X switches and GMK Stealth keycaps “sounds amazing”; user reported broad improvement versus their MK61. Exact plate/PCB/foam stack not reverified; treat as positive subjective baseline, not acoustical measurement.
+- **User-tested 2026-12-10:** NUT65 with Keygeek Y2X switches, GMK Stealth keycaps and FR4 plate “sounds amazing”; user reported broad improvement versus their MK61. PCB/foam stack not reverified; treat as positive subjective baseline, not acoustical measurement.
+- **Pending delivery:** Optional POM plate ordered but not yet received; do not describe as installed or tested. Compare FR4 vs POM later with other variables held constant.
 - **Planned:** Begin with laser-cut Real Wood Paper walnut veneer on the wide top bezel, inspect fit and appearance before bonding.
 - **Aspirational:** Mode Encore-inspired **flush** walnut accent, ideally using 1/8-in (3.175 mm) walnut stock; a recessed pocket cannot be dimensioned until the bezel is inspected and wall thickness verified. Wood can be thinned from the underside.
 - **Aspirational:** Custom removable copper bottom weight; do not assume weight geometry, hole locations, or attachment until measured.
