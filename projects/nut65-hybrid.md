@@ -1,7 +1,14 @@
 # Charcoal NUT65 / 001
 
-**Status:** Black NUT65 and Real Wood Paper walnut sheets physically received (user confirmed 2026-11-27); inspection, measurement and baseline testing not yet documented.
+**Status:** Black NUT65 and Real Wood Paper walnut sheets received 2026-11-27; first positive acoustic configuration reported 2026-12-10. Bezel measurements and veneer prototype not yet recorded.
 **Goal:** One-of-one black aluminum NUT65 with real walnut, preserving stock mechanical quality, mounting, and desired deep acoustic character.
+
+## First acoustic impressions — 2026-12-10
+- **User-tested combination:** Keygeek Y2X switches + GMK Stealth keycaps on the black NUT65.
+- **User assessment:** “sounds amazing.” User also reported the NUT65 sounded better than their troubled walnut MK61 builds with other tried switch/keycap combinations.
+- **Mounting:** PCB gasket reported installed in a related keyboard setup discussion; re-confirm exact mounting configuration, PCB, plate and foam stack before calling it a reproducible preset.
+- **Status:** Favorable subjective first impression, **not** a controlled recording, measured acoustical comparison, or finalized build.
+- **Decision:** Preserve working acoustic setup while designing exterior-only walnut modifications; do not alter the mounting stack simply for aesthetics.
 
 ## Non-negotiables
 - Do not transplant the internals into an untested wood housing.
