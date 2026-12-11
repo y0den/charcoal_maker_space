@@ -4,9 +4,10 @@
 **Goal:** One-of-one black aluminum NUT65 with real walnut, preserving stock mechanical quality, mounting, and desired deep acoustic character.
 
 ## First acoustic impressions — 2026-12-10
-- **User-tested combination:** Keygeek Y2X switches + GMK Stealth keycaps on the black NUT65.
+- **User-tested combination:** Keygeek Y2X switches + GMK Stealth keycaps + **FR4 plate** on the black NUT65.
+- **Ordered, not yet received:** POM plate. No POM sound or feel comparison has been performed.
 - **User assessment:** “sounds amazing.” User also reported the NUT65 sounded better than their troubled walnut MK61 builds with other tried switch/keycap combinations.
-- **Mounting:** PCB gasket reported installed in a related keyboard setup discussion; re-confirm exact mounting configuration, PCB, plate and foam stack before calling it a reproducible preset.
+- **Mounting:** PCB gasket reported installed in a related keyboard setup discussion; re-confirm exact mounting configuration, PCB and foam stack before calling it a reproducible preset.
 - **Status:** Favorable subjective first impression, **not** a controlled recording, measured acoustical comparison, or finalized build.
 - **Decision:** Preserve working acoustic setup while designing exterior-only walnut modifications; do not alter the mounting stack simply for aesthetics.
 
