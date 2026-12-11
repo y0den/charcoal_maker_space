@@ -11,6 +11,12 @@
 - **Status:** Favorable subjective first impression, **not** a controlled recording, measured acoustical comparison, or finalized build.
 - **Decision:** Preserve working acoustic setup while designing exterior-only walnut modifications; do not alter the mounting stack simply for aesthetics.
 
+## Optional 1.6 mm PCB sourcing — 2026-12-10
+- **Wanted, not purchased:** NUT65-specific 1.6 mm **non-flex-cut PCB** to compare with the current 1.2 mm flex-cut PCB; preserve tested Keygeek Y2X + GMK Stealth + FR4 setup for A/B testing.
+- **Official listing:** https://weikav.com/product/nut65-pcb/ (advertised at USD $39; page displayed Add to cart, but checkout/actual inventory was **not verified**).
+- **Stock uncertainty:** NUT65 owners reported spare PCB unavailable through Weikav, KEYMaze, and AliExpress as of October 2026. KeyMaze previously supplied spares; LumeKeebs advertises complete NUT65 builds optionally supplied with 1.6 mm PCB, *not confirmed standalone PCB stock*.
+- **Next:** Check whether official checkout accepts the 1.6 mm option or contact support@weikav.com for restock/direct order; do not buy an unrelated generic 65% PCB without confirmed NUT65 pogo/mounting compatibility.
+
 ## Non-negotiables
 - Do not transplant the internals into an untested wood housing.
 - Preserve PCB/plate/gasket architecture, quick-open function, connectors and controls.
